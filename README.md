@@ -5,7 +5,7 @@
 **Líder de Desarrollo de Software · Senior Full Stack Engineer**<br>
 Córdoba, Argentina · Remoto
 
-Más de 10 años en tecnología, casi siempre en plataformas SaaS: logística y última milla, retail, CRM y e-commerce. Hoy lidero el desarrollo de **ArdeaApp**, un SaaS logístico multi-tenant con más de 80 entidades de dominio, desde la arquitectura hasta la operación en producción.
+Más de 10 años en tecnología y desarrollo web desde 2015, casi siempre en plataformas SaaS: logística y última milla, retail, CRM y e-commerce. Hoy lidero el desarrollo de **ArdeaApp**, un SaaS logístico multi-tenant con más de 80 entidades de dominio, desde la arquitectura hasta la operación en producción.
 
 Antes lideré un NOC 24/7 de 8 analistas y resolví más de 3.000 incidencias N2/N3. Por eso diseño pensando en lo que pasa después del lanzamiento: que el sistema se pueda observar, mantener y escalar.
 
