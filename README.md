@@ -2,7 +2,7 @@
 
 # Fernando Villoldo
 
-**Líder de Desarrollo de Software · Senior Full Stack Engineer**
+**Líder de Desarrollo de Software · Senior Full Stack Engineer**<br>
 Córdoba, Argentina · Remoto
 
 Más de 10 años en tecnología, casi siempre en plataformas SaaS: logística y última milla, retail, CRM y e-commerce. Hoy lidero el desarrollo de **ArdeaApp**, un SaaS logístico multi-tenant con más de 80 entidades de dominio, desde la arquitectura hasta la operación en producción.
