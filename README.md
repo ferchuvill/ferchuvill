@@ -16,8 +16,8 @@ Antes lideré un NOC 24/7 de 8 analistas y resolví más de 3.000 incidencias N2
 | Plataforma | Rubro | Mi trabajo |
 | --- | --- | --- |
 | **ArdeaApp** | Logística y transporte | Liderazgo técnico, arquitectura y desarrollo full stack |
-| **SimpliRoute** | Optimización de rutas | Desarrollo, integraciones y soporte N3 |
-| **Tookane** | Entregas de última milla | Conectores con terceros y soporte N3 |
+| **SimpliRoute** | Optimización de rutas | Desarrollo, integraciones y soporte N3, con FV Desarrollos |
+| **Tookane** | Entregas de última milla | Conectores con terceros y soporte N3, con FV Desarrollos |
 | **Prisma Retail** | Pricing para retail | Soporte de aplicaciones N2, SQL y QA preventivo |
 | **Clientify** | CRM | Integraciones y más de 15 automatizaciones |
 | **PotenciaTuPlan** | Fitness con IA | Producto propio, de punta a punta |
@@ -28,14 +28,14 @@ Antes lideré un NOC 24/7 de 8 analistas y resolví más de 3.000 incidencias N2
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://fitplan-ai-ucyb.vercel.app"><img src="img/potenciatuplan.jpg" alt="Captura de PotenciaTuPlan" width="100%"></a><br><b>PotenciaTuPlan</b><br>SaaS de fitness con IA: planes personalizados, suscripciones y PDF.<br><sub>Next.js, Supabase, MercadoPago, OpenRouter</sub><br><a href="https://fitplan-ai-ucyb.vercel.app">Ver demo</a></td>
-<td width="50%" valign="top"><img src="img/feria-virtual.jpg" alt="Captura de Feria Virtual" width="100%"><br><b>Feria Virtual</b><br>Marketplace con recorrido 2.5D, chat y regateo con ofertas.<br><sub>Next.js, TypeScript, Supabase Realtime</sub></td>
+<td width="50%" valign="top"><a href="https://fernando-villoldo-web.vercel.app/demos/feria-virtual"><img src="img/feria-virtual.jpg" alt="Captura de Feria Virtual" width="100%"></a><br><b>Feria Virtual</b><br>Marketplace con recorrido 2.5D, chat y regateo con ofertas.<br><sub>Next.js, TypeScript, Supabase Realtime</sub><br><a href="https://fernando-villoldo-web.vercel.app/demos/feria-virtual">Ver demo</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="img/pos.jpg" alt="Captura de Sistema POS" width="100%"><br><b>Sistema POS</b><br>Punto de venta a medida: caja, stock, devoluciones y reportes.<br><sub>JavaScript, Vite, Supabase, PostgreSQL</sub></td>
-<td width="50%" valign="top"><img src="img/es-la-percha.jpg" alt="Captura de Es La Percha" width="100%"><br><b>Es La Percha</b><br>E-commerce de streetwear: catálogo, carrito, checkout y gift cards.<br><sub>JavaScript, PostgreSQL, Vercel</sub></td>
+<td width="50%" valign="top"><a href="https://fernando-villoldo-web.vercel.app/demos/pos"><img src="img/pos.jpg" alt="Captura de Sistema POS" width="100%"></a><br><b>Sistema POS</b><br>Punto de venta a medida: caja, stock, devoluciones y reportes.<br><sub>JavaScript, Vite, Supabase, PostgreSQL</sub><br><a href="https://fernando-villoldo-web.vercel.app/demos/pos">Ver demo</a></td>
+<td width="50%" valign="top"><a href="https://fernando-villoldo-web.vercel.app/demos/es-la-percha"><img src="img/es-la-percha.jpg" alt="Captura de Es La Percha" width="100%"></a><br><b>Es La Percha</b><br>E-commerce de streetwear: catálogo, carrito, checkout y gift cards.<br><sub>JavaScript, PostgreSQL, Vercel</sub><br><a href="https://fernando-villoldo-web.vercel.app/demos/es-la-percha">Ver demo</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="img/mistam.jpg" alt="Captura de Mistam" width="100%"><br><b>Mistam</b><br>E-commerce de fábrica: 639 productos, 52 categorías y panel.<br><sub>Serverless, Supabase, PostgreSQL</sub></td>
+<td width="50%" valign="top"><a href="https://fernando-villoldo-web.vercel.app/demos/mistam"><img src="img/mistam.jpg" alt="Captura de Mistam" width="100%"></a><br><b>Mistam</b><br>E-commerce de fábrica: 639 productos, 52 categorías y panel.<br><sub>Serverless, Supabase, PostgreSQL</sub><br><a href="https://fernando-villoldo-web.vercel.app/demos/mistam">Ver demo</a></td>
 <td width="50%" valign="top"><a href="https://techcloud.com.ar"><img src="img/techcloud.jpg" alt="Captura de Techcloud" width="100%"></a><br><b>Techcloud</b><br>Tienda de tecnología con más de 500 SKUs y chatbot de IA.<br><sub>Tiendanube, Node.js, Claude API</sub><br><a href="https://techcloud.com.ar">Ver sitio</a></td>
 </tr>
 <tr>
