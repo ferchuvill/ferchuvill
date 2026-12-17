@@ -1,4 +1,4 @@
-<img src="img/portada.png" alt="Fernando Villoldo, Líder de Desarrollo de Software y Senior Full Stack Engineer" width="100%">
+<img src="img/portada.png" alt="Fernando Villoldo: desarrollo plataformas SaaS y las mantengo funcionando" width="100%">
 
 # Fernando Villoldo
 
